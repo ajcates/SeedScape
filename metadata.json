@@ -1,0 +1,6 @@
+{
+  "name": "Seedscape",
+  "description": "Generative Wallpaper Studio for Android with JavaScript Canvas 2D and p5.js rendering, dynamic native Compose controls, high-resolution export, AI script generation, and scheduled wallpaper rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
